@@ -10,7 +10,9 @@
   <link rel="icon" href="voss/assets/mark.png" type="image/png">
   <link rel="preload" href="voss/assets/editorial.woff" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="voss/style.css">
+  <link rel="stylesheet" href="voss/comparison.css">
   <script src="voss/site.js" defer></script>
+  <script src="voss/comparison.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -23,6 +25,7 @@
     </button>
     <nav id="site-menu" class="site-menu" aria-label="Main navigation">
       <a href="#services">Services</a>
+      <a href="#before-after">Before &amp; After</a>
       <a href="#process">Our Process</a>
       <a href="#service-area">Service Area</a>
     </nav>
@@ -130,6 +133,51 @@
           </article>
         </div>
         <p class="photo-note">Images show design inspiration.</p>
+      </div>
+    </section>
+
+    <section class="comparison-section" id="before-after" aria-labelledby="comparison-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <p class="kicker">Before &amp; After</p>
+            <h2 id="comparison-title">See what <em>can change.</em></h2>
+          </div>
+          <p>Drag the handle to compare each room before and after a renovation.</p>
+        </div>
+        <div class="comparison-grid">
+          <figure class="comparison-card">
+            <div class="comparison-stage">
+              <img class="comparison-photo" src="voss/assets/comparison-kitchen-after.jpg" alt="Renovated kitchen with oak cabinets and a light stone island" width="1128" height="752" loading="lazy" draggable="false">
+              <img class="comparison-photo comparison-photo--before" src="voss/assets/comparison-kitchen-before.jpg" alt="The same kitchen with dated cabinets and an older island finish" width="1128" height="752" loading="lazy" draggable="false">
+              <input class="comparison-range" type="range" min="0" max="100" value="50" aria-label="Compare kitchen remodeling before and after" aria-valuetext="50% after">
+              <span class="comparison-label comparison-label--before" aria-hidden="true">Before</span>
+              <span class="comparison-label comparison-label--after" aria-hidden="true">After</span>
+              <span class="comparison-divider" aria-hidden="true"></span>
+              <span class="comparison-handle" aria-hidden="true"><i></i><i></i></span>
+            </div>
+            <figcaption class="comparison-caption">
+              <div><h3>Kitchen Remodeling</h3><p>Updated cabinets, countertops and island finishes.</p></div>
+              <a href="#estimate" class="service-link" data-service="Kitchen remodeling">Plan a kitchen remodel</a>
+            </figcaption>
+          </figure>
+          <figure class="comparison-card">
+            <div class="comparison-stage">
+              <img class="comparison-photo" src="voss/assets/comparison-floor-after.jpg" alt="Living room with new wide-plank wood flooring" width="1128" height="752" loading="lazy" draggable="false">
+              <img class="comparison-photo comparison-photo--before" src="voss/assets/comparison-floor-before.jpg" alt="The same living room with worn square tile flooring" width="1128" height="752" loading="lazy" draggable="false">
+              <input class="comparison-range" type="range" min="0" max="100" value="50" aria-label="Compare flooring before and after" aria-valuetext="50% after">
+              <span class="comparison-label comparison-label--before" aria-hidden="true">Before</span>
+              <span class="comparison-label comparison-label--after" aria-hidden="true">After</span>
+              <span class="comparison-divider" aria-hidden="true"></span>
+              <span class="comparison-handle" aria-hidden="true"><i></i><i></i></span>
+            </div>
+            <figcaption class="comparison-caption">
+              <div><h3>Flooring Installation</h3><p>Worn tile replaced with warm, wide-plank wood.</p></div>
+              <a href="#estimate" class="service-link" data-service="Flooring installation">Plan a flooring project</a>
+            </figcaption>
+          </figure>
+        </div>
+        <p class="photo-note">Illustrative renovation examples.</p>
       </div>
     </section>
 
